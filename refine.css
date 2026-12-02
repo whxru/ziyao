@@ -1,0 +1,408 @@
+/* =====================================================
+   REFINE.CSS — Visual Evolution
+   Clean whites, cobalt accent, stronger identity
+   ===================================================== */
+
+/* --- Color palette reset --------------------------------- */
+:root {
+  --cobalt: #0d47a1;
+  --cobalt-light: #1565c0;
+  --cobalt-pale: #e3f2fd;
+  --text-dark: #0a0a09;
+  --text-mid: #3a3a38;
+  --text-light: #5f5f5c;
+  --border-light: #e0e0dc;
+}
+
+body {
+  background: #fff;
+  color: var(--text-dark);
+}
+
+a {
+  text-decoration-color: #b8b8b4;
+}
+a:hover {
+  text-decoration-color: var(--text-dark);
+}
+
+/* --- Sidebar: neutral cool white ----------------------- */
+@media (min-width: 701px) {
+  .page-wrap {
+    grid-template-columns: 242px minmax(0, 1fr);
+  }
+}
+
+.sidebar {
+  background: #fafbfc;
+  border-right: 1px solid var(--border-light);
+}
+
+.site-nav {
+  border-top: 1px solid var(--border-light);
+}
+
+/* --- Identity: stronger, asymmetric typography --------- */
+#profile::before {
+  content: '';
+  display: block;
+  width: 32px;
+  height: 2px;
+  background: var(--cobalt);
+  margin-bottom: 0.6rem;
+  position: relative;
+}
+
+h1.name {
+  font-family: Georgia, serif;
+  font-size: 1.75rem;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.025em;
+  color: var(--text-dark);
+}
+
+.name-zh {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--cobalt);
+  letter-spacing: 0.15em;
+  margin-top: 0.3rem;
+  display: block;
+}
+
+.avatar img {
+  border: 1.5px solid var(--cobalt);
+}
+
+.role {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: var(--cobalt);
+  text-transform: uppercase;
+  margin-top: 0.5rem;
+}
+
+.affil {
+  font-size: 0.735rem;
+  line-height: 1.6;
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+.contact {
+  gap: 0.35rem;
+  margin-top: 0.6rem;
+}
+.contact li {
+  font-size: 0.72rem;
+  color: var(--text-light);
+}
+.contact li svg {
+  color: var(--cobalt);
+  opacity: 0.75;
+}
+.contact a {
+  color: var(--cobalt);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(13, 71, 161, 0.3);
+}
+.contact a:hover {
+  border-bottom-color: var(--cobalt);
+  background: rgba(13, 71, 161, 0.03);
+  padding-bottom: 1px;
+}
+
+/* --- Navigation ------------------------------------------ */
+.site-nav a {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-mid);
+  letter-spacing: 0.02em;
+  padding: 0.4rem 0;
+  text-decoration: none;
+  position: relative;
+}
+.site-nav a:hover {
+  color: var(--cobalt);
+}
+.site-nav a::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--cobalt);
+  transition: width 0.2s ease;
+}
+.site-nav a:hover::after {
+  width: 100%;
+}
+
+/* --- Main content background ----------------------------- */
+#content {
+  background: #fff;
+}
+
+/* --- Section titles: cobalt, bolder, larger ------------- */
+.section-title {
+  font-family: system-ui, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--cobalt);
+  border-top: 2px solid var(--cobalt);
+  border-bottom: 1px solid var(--border-light);
+  padding: 0.65rem 0 0.5rem;
+  margin-bottom: 1.4rem;
+  position: relative;
+}
+
+/* --- Bio section with typographic graphic -------------- */
+#bio {
+  position: relative;
+}
+
+#bio .bio-text {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--text-mid);
+  max-width: 55ch;
+}
+
+/* Scholarly geometric accent: asymmetric typographic cut */
+#bio::after {
+  content: '';
+  position: absolute;
+  right: 2rem;
+  top: 3.2rem;
+  width: 160px;
+  height: 140px;
+  background:
+    linear-gradient(135deg, var(--cobalt) 0%, var(--cobalt) 1px, transparent 1px, transparent 100%),
+    linear-gradient(45deg, var(--cobalt) 0%, var(--cobalt) 1px, transparent 1px, transparent 100%),
+    linear-gradient(90deg, transparent 48%, var(--cobalt) 48%, var(--cobalt) 52%, transparent 52%),
+    linear-gradient(0deg, transparent 42%, var(--cobalt) 42%, var(--cobalt) 46%, transparent 46%);
+  background-size: 100% 100%, 100% 100%, 100% 50%, 60% 100%;
+  background-position: 0 0, 0 0, 0 20px, 20% 0;
+  background-repeat: no-repeat;
+  opacity: 0.15;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@media (max-width: 1100px) {
+  #bio::after {
+    display: none;
+  }
+}
+
+/* --- Publications: improved readability ----------------- */
+.pub-note {
+  font-size: 0.76rem;
+  color: var(--text-light);
+  margin-bottom: 0.65rem;
+  font-weight: 500;
+}
+
+.pub-list {
+  border-top: 1.5px solid var(--cobalt);
+}
+
+.pub-list > li {
+  padding: 0.95rem 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.pub-list > li::before {
+  font-size: 0.72rem;
+  color: var(--cobalt);
+  font-weight: 700;
+  opacity: 0.8;
+  padding-top: 0.1em;
+}
+
+.pub-entry {
+  gap: 0.25rem;
+}
+
+.pub-title {
+  font-family: Georgia, serif;
+  font-size: 0.98rem;
+  font-weight: 900;
+  line-height: 1.4;
+  color: var(--text-dark);
+  letter-spacing: -0.01em;
+}
+
+.pub-authors {
+  font-size: 0.8rem;
+  color: var(--text-light);
+  line-height: 1.55;
+  margin-top: 0.1rem;
+}
+.pub-authors em {
+  font-weight: 700;
+  color: var(--text-mid);
+  font-style: normal;
+}
+
+.corresp {
+  color: var(--text-light);
+  font-size: 0.8em;
+  font-weight: 600;
+}
+
+.pub-venue {
+  font-size: 0.8rem;
+  color: var(--text-light);
+  line-height: 1.6;
+  gap: 0.5rem;
+  margin-top: 0.15rem;
+}
+.pub-venue i {
+  color: var(--text-light);
+  font-style: italic;
+}
+
+.paper-award {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #c65911;
+  background: #fff8f0;
+  border: 1px solid #f0d4c4;
+  padding: 0.1em 0.55em;
+  border-radius: 2px;
+  font-family: system-ui, sans-serif;
+  white-space: nowrap;
+}
+
+.pub-status {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #1b5e20;
+  background: #f1f8f4;
+  border: 1px solid #c8e6c9;
+  padding: 0.1em 0.5em;
+  border-radius: 2px;
+  font-family: system-ui, sans-serif;
+}
+
+.pub-links {
+  gap: 0.4rem;
+}
+.pub-links a {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--cobalt);
+  background: var(--cobalt-pale);
+  border: 1px solid #90caf9;
+  padding: 0.12em 0.5em;
+  border-radius: 3px;
+  text-decoration: none;
+  transition: all 0.15s ease;
+  font-family: system-ui, sans-serif;
+}
+.pub-links a:hover {
+  background: #bbdefb;
+  border-color: var(--cobalt);
+  color: var(--cobalt);
+}
+
+/* --- Awards section ------------------------------------- */
+.award-list {
+  border-top: 1.5px solid var(--cobalt);
+}
+.award-list li {
+  font-size: 0.9rem;
+  color: var(--text-mid);
+  line-height: 1.65;
+  padding: 0.65rem 0 0.65rem 1.3rem;
+  border-bottom: 1px solid var(--border-light);
+}
+.award-list li::before {
+  color: var(--cobalt);
+  font-weight: 700;
+  left: -0.2rem;
+}
+
+/* --- Footer ------------------------------------------------ */
+.site-footer {
+  background: #fafbfc;
+  border-top: 1px solid var(--border-light);
+}
+.footer-inner {
+  font-size: 0.74rem;
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+/* --- Link underlines: subtle cobalt -------------------- */
+#bio a, #awards a {
+  color: var(--cobalt);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(13, 71, 161, 0.4);
+  font-weight: 500;
+}
+#bio a:hover, #awards a:hover {
+  text-decoration-color: var(--cobalt);
+}
+
+/* --- Focus states: cobalt -------------------------------- */
+:focus-visible {
+  outline: 2px solid var(--cobalt);
+  outline-offset: 2px;
+}
+
+/* --- Responsive adjustments ----- */
+@media (max-width: 700px) {
+  .site-nav {
+    column-gap: 0.85rem;
+  }
+  .site-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2rem;
+  }
+  .sidebar {
+    background: #fafbfc;
+    border-bottom: 2px solid var(--cobalt);
+  }
+  h1.name {
+    font-size: 1.5rem;
+  }
+  .section-title {
+    font-size: 0.68rem;
+    padding: 0.55rem 0 0.4rem;
+  }
+  #content {
+    padding: 1.75rem 1.25rem 3rem;
+  }
+}
+
+@media (max-width: 430px) {
+  h1.name {
+    font-size: 1.35rem;
+    font-weight: 800;
+  }
+  .pub-title {
+    font-size: 0.925rem;
+  }
+  .pub-authors {
+    font-size: 0.775rem;
+  }
+  .pub-venue {
+    font-size: 0.775rem;
+  }
+  #content {
+    padding: 1.5rem 1rem 2.5rem;
+  }
+}

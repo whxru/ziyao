@@ -5,113 +5,243 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Academic homepage of Ziyao Huang – Postdoctoral Fellow at City University of Hong Kong. Research: information freshness, wireless networking, RL, algorithms." />
   <title>Ziyao Huang — Academic Homepage</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="refine.css" />
+  <link rel="stylesheet" href="profile.css" />
+  <link rel="stylesheet" href="header.css" />
+  <link rel="stylesheet" href="navigation.css" />
+  <link rel="stylesheet" href="accepted.css" />
+  <script src="navigation.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap">
-      <a class="skip-link" href="#content">Skip to content</a>
-      <h1 class="visually-hidden">Ziyao Huang</h1>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="#bio">Bio</a>
-        <a href="#publications">Publications</a>
-        <a href="#awards">Awards</a>
-        <a href="http://github.com/whxru/" target="_blank" rel="noopener">GitHub</a>
-      </nav>
-    </div>
-  </header>
+  <a class="skip-link" href="#content">Skip to content</a>
 
-  <main id="content" class="wrap">
-    <!-- Profile -->
-    <section id="profile" class="card profile" aria-labelledby="profile-title">
-      <div class="profile-header">
-        <h2 id="profile-title" class="section-title">Profile</h2>
-      </div>
-      <div class="profile-body">
+  <header class="masthead" aria-label="Identity and navigation">
+    <div class="masthead-inner">
+      <div id="profile" class="identity portrait-layout">
         <figure class="avatar">
-          <img src="photo.png" alt="Portrait of Ziyao Huang" width="1122" height="1402" />
+          <img src="portrait.jpg" alt="Portrait of Ziyao Huang" width="448" height="560" />
         </figure>
-        <div class="profile-meta">
-          <h3 class="name">Ziyao&nbsp;Huang <span class="name-alt">(黄子尧)</span></h3>
+        <div class="identity-text">
+          <h1 class="name">Ziyao Huang</h1>
+          <span class="name-zh" lang="zh-Hans">黄子尧</span>
           <p class="role">Postdoctoral Fellow</p>
           <p class="affil">
             Department of Computer Science<br />
             City University of Hong Kong
           </p>
-          <ul class="contact">
-            <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6v12H4V6l8 5 8-5zM4 6l8 5 8-5" fill="currentColor"/></svg>
-              <a href="mailto:seuhuangziyao@outlook.com">seuhuangziyao@outlook.com</a>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 017 7c0 5.25-7 13-7 13S5 14.25 5 9a7 7 0 017-7zm0 9a2 2 0 100-4 2 2 0 000 4z" fill="currentColor"/></svg>
-              Room 108, InnoCentre.
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l4-3 4 3v10c0 1.1-.9 2-2 2H9c-1.1 0-2-.9-2-2V7z" fill="currentColor"/></svg>
-              <a href="http://github.com/whxru/" target="_blank" rel="noopener">GitHub /whxru</a>
-            </li>
-          </ul>
         </div>
+        <ul class="contact">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true" width="13" height="13">
+              <path d="M20 6v12H4V6l8 5 8-5zM4 6l8 5 8-5" fill="currentColor"/>
+            </svg>
+            <a href="mailto:seuhuangziyao@outlook.com">seuhuangziyao@outlook.com</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true" width="13" height="13">
+              <path d="M12 2a7 7 0 017 7c0 5.25-7 13-7 13S5 14.25 5 9a7 7 0 017-7zm0 9a2 2 0 100-4 2 2 0 000 4z" fill="currentColor"/>
+            </svg>
+            Room 108, InnoCentre.
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true" width="13" height="13">
+              <path d="M8 7l4-3 4 3v10c0 1.1-.9 2-2 2H9c-1.1 0-2-.9-2-2V7z" fill="currentColor"/>
+            </svg>
+            <a href="http://github.com/whxru/" target="_blank" rel="noopener">GitHub /whxru</a>
+          </li>
+        </ul>
       </div>
-    </section>
+    </div>
+  </header><!-- /masthead -->
 
-    <!-- Bio -->
-    <section id="bio" class="card" aria-labelledby="bio-title">
-      <h2 id="bio-title" class="section-title">Bio</h2>
-      <p>
-        I received my bachelor's degree from the School of Computer Science and Technology at Southeast University in 2018 and my doctorate from the School of Computer Science and Technology at Southeast University and the Department of Computer Science at City University of Hong Kong in 2024. My advisor and co-advisor are
-        <a href="https://cse.seu.edu.cn/2019/0103/c23024a257230/page.htm" target="_blank" rel="noopener">Prof. Weiwei Wu</a>
-        and
-        <a href="https://www.cs.cityu.edu.hk/~jianwang/" target="_blank" rel="noopener">Prof. Jianping Wang</a>.
-        I am now a postdoc fellow at the City University of Hong Kong. My research interests include information freshness, wireless networking, reinforcement learning, and algorithm design.
-      </p>
-    </section>
+  <details class="section-dock">
+    <summary class="section-dock-toggle" aria-label="Page navigation">
+      <span class="section-dock-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
+    </summary>
+    <nav class="section-dock-links" aria-label="Primary">
+      <a href="#bio">Bio</a>
+      <a href="#publications">Publications</a>
+      <a href="#awards">Awards</a>
+      <a href="http://github.com/whxru/" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
+  </details>
 
-    <!-- Publications -->
-    <section id="publications" class="card" aria-labelledby="pub-title">
-      <h2 id="pub-title" class="section-title">Publications</h2>
-      <p class="pub-note"><sup class="corresp">*</sup> indicates corresponding author</p>
-      <ol class="pub-list">
-        <li><em>Ziyao Huang</em>, Kui Wu, Weiwei Wu, Xiaotong Qi, Jianping Wang, Jen-Ming Wu. “Panorama: LLM-Guided Heuristics for Digital Twin-Empowered Vehicular Edge Computing”. <i>IEEE International Conference on Distributed Computing Systems
-(ICDCS)</i>, 2026. <span class="paper-award">Distinguished Paper Award (5/742)</span></li>
-        <li><em>Ziyao Huang</em>, Weiwei Wu, Kui Wu, Wei-Bin Lee, Jianping Wang. “CALM: Co-evolution of Algorithms and Language Model for Automatic Heuristic Design”. <i>International Conference on Learning Representations (ICLR)</i>, 2026.</li>
-        <li>Tianle Wang, Yanghe Zou, Xiang Liu, <em>Ziyao Huang</em><sup class="corresp">*</sup>, Chenchen Fu, Weiwei Wu. “Beyond Task-Only Matching: Personalized Skill Routing with Counterfactual Evaluation”. <i>AAAI Conference on Artificial Intelligence (AAAI)</i>, 2027 (accepted).</li>
-        <li>Yang Lu, Jie Wang, Xiaoyun Dong, <em>Ziyao Huang</em><sup class="corresp">*</sup>, Bingyi Liu<sup class="corresp">*</sup>, Jen-Ming Wu, Jianping Wang<sup class="corresp">*</sup>. “VI-Planning: Infrastructure-Assisted Real-Time Planning Optimization for Autonomous Driving”. <i>Annual International Conference on Mobile Computing and Networking (MobiCom)</i>, 2025.</li>
-        <li>Zesheng Jia, Jin Wang, Siao Liu, Lingzhi Li, <em>Ziyao Huang</em>, Yunjiang Xu, Jianping Wang. “Move What Matters: Parameter-Efficient Domain Adaptation via Optimal Transport Flow for Collaborative Perception”. <i>AAAI Conference on Artificial Intelligence (AAAI)</i>, 2027 (accepted).</li>
-        <li><em>Ziyao Huang</em>, Weiwei Wu, Kui Wu, Guanyu Gao, Jianping Wang. “Minimizing Age of Semantic Information for Analytics-Oriented Video Streaming Systems.” <i>IEEE Transactions on Mobile Computing (TMC)</i>, 2025.</li>
-        <li><em>Ziyao Huang</em>, Weiwei Wu, Vincent Chau, Kui Wu, Xiang Liu, and Jianping Wang. “Minimizing Age of Event in Artificial Intelligence of Things.” <i>ACM Transactions on Sensor Networks (TOSN)</i>, 2025.</li>
-        <li><em>Ziyao Huang</em>, Weiwei Wu, Kui Wu, Hang Yuan, Chenchen Fu, Feng Shan, Jianping Wang, and Junzhou Luo. “LI2: A New Learning-based Approach to Timely Monitoring of Points-of-Interest with UAV.” <i>IEEE Transactions on Mobile Computing (TMC)</i>, 2024.</li>
-        <li><em>Ziyao Huang</em>, Weiwei Wu, Chenchen Fu, Vincent Chau, Xiang Liu, Jianping Wang, and Junzhou Luo. “AoI-Guaranteed Bandit: Information Gathering over Unreliable Channels.” <i>IEEE Transactions on Mobile Computing (TMC)</i>, 2024.</li>
-        <li><em>Ziyao Huang</em>, Weiwei Wu, Chenchen Fu, Xiang Liu, Feng Shan, Jianping Wang, and Xueyong Xu. “Communication-Topology Preserving Motion Planning: Enabling Static Routing in UAV Networks.” <i>ACM Transactions on Sensor Networks (TOSN)</i>, 2023.</li>
-        <li><em>Ziyao Huang</em>, Weiwei Wu, Feng Shan, Yuxin Bian, Kejie Lu, Zhenjiang Li, Jianping Wang, and Jin Wang. “CoUAS: Enable Cooperation for Unmanned Aerial Systems.” <i>ACM Transactions on Sensor Networks (TOSN)</i> 16(3), Article 24, 2020. <a href="https://github.com/whxru/CoUAS" target="_blank" rel="noopener">[Code]</a> <a href="https://www.youtube.com/watch?v=FC7hE3gI3ck" target="_blank" rel="noopener">[Demo]</a></li>
-        <li><em>Ziyao Huang</em>, Weiwei Wu, Feng Shan, Yuxin Bian, Zhenjiang Li, Jianping Wang, and Jin Wang. “CoUAS: A Cooperative UAV Fleet Control and Monitoring Platform.” <i>2019 IEEE Globecom Workshops (GC Wkshps)</i>, 2019.</li>
-      </ol>
-    </section>
+  <!-- Main reading area -->
+  <main id="content" tabindex="-1">
 
-    <!-- Awards -->
-    <section id="awards" class="card" aria-labelledby="awards-title">
-      <h2 id="awards-title" class="section-title">Awards</h2>
-      <ul class="award-list">
-        <li>ICDCS Distinguished Paper Award (5/742), 2026.</li>
-        <li>MobiCom Best Poster Award Runner-up (4 awarded posters), 2025.</li>
-        <li>Huawei Scholarship, 2021.</li>
-      </ul>
-    </section>
-  </main>
+      <!-- Bio -->
+      <section id="bio" aria-labelledby="bio-title">
+        <h2 id="bio-title" class="section-title">Bio</h2>
+        <p class="bio-text">
+          I received my bachelor's degree from the School of Computer Science and Technology at Southeast University in 2018 and my doctorate from the School of Computer Science and Technology at Southeast University and the Department of Computer Science at City University of Hong Kong in 2024. My advisor and co-advisor are
+          <a href="https://cse.seu.edu.cn/2019/0103/c23024a257230/page.htm" target="_blank" rel="noopener">Prof. Weiwei Wu</a>
+          and
+          <a href="https://www.cs.cityu.edu.hk/~jianwang/" target="_blank" rel="noopener">Prof. Jianping Wang</a>.
+          I am now a postdoc fellow at the City University of Hong Kong. My research interests include information freshness, wireless networking, reinforcement learning, and algorithm design.
+        </p>
+      </section>
+
+      <!-- Publications -->
+      <section id="publications" aria-labelledby="pub-title">
+        <h2 id="pub-title" class="section-title">Publications</h2>
+        <p class="pub-note"><sup class="corresp">*</sup> indicates corresponding author</p>
+        <div class="pub-group">
+          <h3 id="conference-papers">Conference Papers</h3>
+          <ol class="pub-list" aria-labelledby="conference-papers">
+            <li>
+              <div class="pub-entry">
+                <p class="pub-title">Panorama: LLM-Guided Heuristics for Digital Twin-Empowered Vehicular Edge Computing</p>
+                <div class="pub-meta">
+                  <div class="pub-meta-text">
+                    <p class="pub-authors"><em>Ziyao Huang</em>, Kui Wu, Weiwei Wu, Xiaotong Qi, Jianping Wang, Jen-Ming Wu</p>
+                    <p class="pub-venue"><span><i>IEEE International Conference on Distributed Computing Systems (ICDCS)</i>, 2026</span></p>
+                  </div>
+                  <span class="paper-award">
+                    <span class="paper-award-name"><span>Distinguished</span> <span>Paper Award</span></span>
+                  </span>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="pub-entry">
+                <p class="pub-title">CALM: Co-evolution of Algorithms and Language Model for Automatic Heuristic Design</p>
+                <p class="pub-authors"><em>Ziyao Huang</em>, Weiwei Wu, Kui Wu, Wei-Bin Lee, Jianping Wang</p>
+                <p class="pub-venue"><i>International Conference on Learning Representations (ICLR)</i>, 2026</p>
+              </div>
+            </li>
+
+            <li>
+              <div class="pub-entry">
+                <p class="pub-title">Beyond Task-Only Matching: Personalized Skill Routing with Counterfactual Evaluation</p>
+                <p class="pub-authors">Tianle Wang, Yanghe Zou, Xiang Liu<sup class="corresp">*</sup>, <em>Ziyao Huang</em><sup class="corresp">*</sup>, Chenchen Fu, Weiwei Wu</p>
+                <p class="pub-venue"><span><i>AAAI Conference on Artificial Intelligence (AAAI)</i>, 2027 <span class="pub-status">Accepted</span></span></p>
+              </div>
+            </li>
+
+            <li>
+              <div class="pub-entry">
+                <p class="pub-title">VI-Planning: Infrastructure-Assisted Real-Time Planning Optimization for Autonomous Driving</p>
+                <div class="pub-meta">
+                  <div class="pub-meta-text">
+                    <p class="pub-authors">Yang Lu, Jie Wang, Xiaoyun Dong, <em>Ziyao Huang</em><sup class="corresp">*</sup>, Bingyi Liu<sup class="corresp">*</sup>, Jen-Ming Wu, Jianping Wang<sup class="corresp">*</sup></p>
+                    <p class="pub-venue"><span><i>Annual International Conference on Mobile Computing and Networking (MobiCom)</i>, 2025</span></p>
+                  </div>
+                  <span class="paper-award">
+                    <span class="paper-award-name"><span>Best Poster Award</span> <span>Runner-up</span></span>
+                  </span>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="pub-entry">
+                <p class="pub-title">Move What Matters: Parameter-Efficient Domain Adaptation via Optimal Transport Flow for Collaborative Perception</p>
+                <p class="pub-authors">Zesheng Jia, Jin Wang, Siao Liu, Lingzhi Li, <em>Ziyao Huang</em>, Yunjiang Xu, Jianping Wang</p>
+                <p class="pub-venue"><span><i>AAAI Conference on Artificial Intelligence (AAAI)</i>, 2027 <span class="pub-status">Accepted</span></span></p>
+              </div>
+            </li>
+
+            <li>
+              <div class="pub-entry">
+                <p class="pub-title">CoUAS: A Cooperative UAV Fleet Control and Monitoring Platform</p>
+                <p class="pub-authors"><em>Ziyao Huang</em>, Weiwei Wu, Feng Shan, Yuxin Bian, Zhenjiang Li, Jianping Wang, and Jin Wang</p>
+                <p class="pub-venue"><i>2019 IEEE Globecom Workshops (GC Wkshps)</i>, 2019</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="pub-group">
+          <h3 id="journal-articles">Journal Articles</h3>
+          <ol class="pub-list" aria-labelledby="journal-articles">
+            <li>
+              <div class="pub-entry">
+                <p class="pub-title">Minimizing Age of Semantic Information for Analytics-Oriented Video Streaming Systems</p>
+                <p class="pub-authors"><em>Ziyao Huang</em>, Weiwei Wu, Kui Wu, Guanyu Gao, Jianping Wang</p>
+                <p class="pub-venue"><i>IEEE Transactions on Mobile Computing (TMC)</i>, 2025</p>
+              </div>
+            </li>
+
+            <li>
+              <div class="pub-entry">
+                <p class="pub-title">Minimizing Age of Event in Artificial Intelligence of Things</p>
+                <p class="pub-authors"><em>Ziyao Huang</em>, Weiwei Wu, Vincent Chau, Kui Wu, Xiang Liu, and Jianping Wang</p>
+                <p class="pub-venue"><i>ACM Transactions on Sensor Networks (TOSN)</i>, 2025</p>
+              </div>
+            </li>
+
+            <li>
+              <div class="pub-entry">
+                <p class="pub-title">LI2: A New Learning-based Approach to Timely Monitoring of Points-of-Interest with UAV</p>
+                <p class="pub-authors"><em>Ziyao Huang</em>, Weiwei Wu, Kui Wu, Hang Yuan, Chenchen Fu, Feng Shan, Jianping Wang, and Junzhou Luo</p>
+                <p class="pub-venue"><i>IEEE Transactions on Mobile Computing (TMC)</i>, 2024</p>
+              </div>
+            </li>
+
+            <li>
+              <div class="pub-entry">
+                <p class="pub-title">AoI-Guaranteed Bandit: Information Gathering over Unreliable Channels</p>
+                <p class="pub-authors"><em>Ziyao Huang</em>, Weiwei Wu, Chenchen Fu, Vincent Chau, Xiang Liu, Jianping Wang, and Junzhou Luo</p>
+                <p class="pub-venue"><i>IEEE Transactions on Mobile Computing (TMC)</i>, 2024</p>
+              </div>
+            </li>
+
+            <li>
+              <div class="pub-entry">
+                <p class="pub-title">Communication-Topology Preserving Motion Planning: Enabling Static Routing in UAV Networks</p>
+                <p class="pub-authors"><em>Ziyao Huang</em>, Weiwei Wu, Chenchen Fu, Xiang Liu, Feng Shan, Jianping Wang, and Xueyong Xu</p>
+                <p class="pub-venue"><i>ACM Transactions on Sensor Networks (TOSN)</i>, 2023</p>
+              </div>
+            </li>
+
+            <li>
+              <div class="pub-entry">
+                <p class="pub-title">CoUAS: Enable Cooperation for Unmanned Aerial Systems</p>
+                <p class="pub-authors"><em>Ziyao Huang</em>, Weiwei Wu, Feng Shan, Yuxin Bian, Kejie Lu, Zhenjiang Li, Jianping Wang, and Jin Wang</p>
+                <p class="pub-venue"><i>ACM Transactions on Sensor Networks (TOSN)</i>, 16(3), Article 24, 2020</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Awards -->
+      <section id="awards" aria-labelledby="awards-title">
+        <h2 id="awards-title" class="section-title">Awards</h2>
+        <ul class="award-list" role="list">
+          <li>
+            <div class="award-description">
+              <strong>Distinguished Paper Award</strong>
+              <span class="award-detail">ICDCS · 5/742</span>
+            </div>
+            <time datetime="2026">2026</time>
+          </li>
+          <li>
+            <div class="award-description">
+              <strong>Best Poster Award Runner-up</strong>
+              <span class="award-detail">MobiCom · 4 awarded posters</span>
+            </div>
+            <time datetime="2025">2025</time>
+          </li>
+          <li>
+            <div class="award-description">
+              <strong>Huawei Scholarship</strong>
+            </div>
+            <time datetime="2021">2021</time>
+          </li>
+        </ul>
+      </section>
+
+    </main><!-- /content -->
 
   <footer class="site-footer">
-    <div class="wrap">
+    <div class="footer-inner">
       <small>© <span id="year"></span> Ziyao Huang</small>
     </div>
-    <script>
-      document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
   </footer>
+
 </body>
 </html>

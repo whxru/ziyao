@@ -1,0 +1,586 @@
+/* =====================================================
+   PROFILE.CSS — Editorial Redesign
+   Masthead-centric scholarly composition with
+   intentional curved motif and disciplined spacing
+   ===================================================== */
+
+/* --- Layout foundation -------------------------------- */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- Masthead: horizontal identity + motif ----------- */
+.masthead {
+  position: relative;
+  background: #fff;
+  border-bottom: 1px solid #e5e5e3;
+  overflow: hidden;
+}
+
+.masthead-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.5rem 2.75rem 1.45rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* Identity: name + contact text left, portrait right */
+.identity {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 136px;
+  align-items: start;
+  gap: 2.5rem;
+  margin-bottom: 1.75rem;
+  position: relative;
+  z-index: 2;
+}
+
+#profile::before,
+#bio::after {
+  content: none;
+}
+
+.identity-text {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+h1.name {
+  font-family: Georgia, serif;
+  font-size: clamp(2.4rem, 5.2vw, 4rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: #0a0a09;
+  margin: 0;
+}
+
+.name-zh {
+  font-family: system-ui, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: #6f6f6c;
+  margin-top: 0.4rem;
+  display: block;
+}
+
+.role {
+  font-family: system-ui, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: #3a3a38;
+  margin-top: 0.6rem;
+  margin-bottom: 0;
+}
+
+.affil {
+  font-family: system-ui, sans-serif;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: #5f5f5c;
+  font-weight: 400;
+  margin: 0.35rem 0 0;
+}
+
+.contact {
+  list-style: none;
+  margin: 0.6rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-family: system-ui, sans-serif;
+}
+
+.contact li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  color: #5f5f5c;
+  line-height: 1.4;
+}
+
+.contact li svg {
+  flex-shrink: 0;
+  margin-top: 0.15em;
+  opacity: 0.65;
+}
+
+.contact a {
+  color: #0d47a1;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(13, 71, 161, 0.3);
+  transition: all 0.15s ease;
+}
+
+.contact a:hover {
+  border-bottom-color: #0d47a1;
+  background: rgba(13, 71, 161, 0.03);
+}
+
+@media (min-width: 701px) {
+  .contact {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.55rem 1.2rem;
+  }
+}
+
+/* Avatar: compact, right-aligned */
+.avatar {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: center;
+  margin: 0;
+  width: 100%;
+  max-width: 160px;
+}
+
+.avatar img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #d8d8d6;
+  background: #fafbfc;
+}
+
+/* --- Curved motif: fine trajectory lines ------------ */
+.masthead::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: max(1rem, calc((100% - 1100px) / 2));
+  width: 220px;
+  height: 200px;
+  pointer-events: none;
+  z-index: 1;
+  background:
+    /* Outer arc (smallest opacity) */
+    radial-gradient(circle at 220px -20px, transparent 68px,  rgba(13, 71, 161, 0.08) 68.5px, rgba(13, 71, 161, 0.08) 69.5px, transparent 70px),
+    /* Arc 2 */
+    radial-gradient(circle at 220px -20px, transparent 90px,  rgba(13, 71, 161, 0.1) 90.5px, rgba(13, 71, 161, 0.1) 91.5px, transparent 92px),
+    /* Arc 3 */
+    radial-gradient(circle at 220px -20px, transparent 112px, rgba(13, 71, 161, 0.11) 112.5px, rgba(13, 71, 161, 0.11) 113.5px, transparent 114px),
+    /* Arc 4 */
+    radial-gradient(circle at 220px -20px, transparent 134px, rgba(13, 71, 161, 0.12) 134.5px, rgba(13, 71, 161, 0.12) 135.5px, transparent 136px),
+    /* Arc 5 (innermost, strongest) */
+    radial-gradient(circle at 220px -20px, transparent 156px, rgba(13, 71, 161, 0.13) 156.5px, rgba(13, 71, 161, 0.13) 157.5px, transparent 158px);
+  background-size: 100% 100%;
+  background-position: 0 0;
+  background-repeat: no-repeat;
+}
+
+/* Navigation in masthead */
+.site-nav {
+  display: flex;
+  flex-direction: row;
+  gap: 1.5rem;
+  border-top: 1px solid #e5e5e3;
+  padding-top: 0.9rem;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  font-family: system-ui, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: #3a3a38;
+  text-decoration: none;
+  padding: 0.25rem 0;
+  border-bottom: 1px solid transparent;
+  transition: all 0.15s ease;
+}
+
+.site-nav a:hover {
+  color: #0d47a1;
+  border-bottom-color: #0d47a1;
+}
+
+/* --- Main content ------------------------------------ */
+#content {
+  flex: 1;
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 1.65rem 2.75rem 3.5rem;
+  outline: none;
+}
+
+section {
+  margin-bottom: 1.85rem;
+}
+
+/* --- Section headings: refined, natural case -------- */
+.section-title {
+  font-family: Georgia, serif;
+  font-size: 1.6rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #0a0a09;
+  border-top: 1px solid #e5e5e3;
+  border-bottom: none;
+  padding: 0.65rem 0 0;
+  margin: 0 0 0.65rem;
+}
+
+#bio .section-title {
+  border-top: 0;
+  padding-top: 0;
+}
+
+/* --- Bio section ------------------------------------ */
+#bio .bio-text {
+  font-family: Georgia, serif;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: #3a3a38;
+  max-width: 65ch;
+  margin: 0;
+}
+
+#bio a {
+  color: #0d47a1;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(13, 71, 161, 0.4);
+}
+
+#bio a:hover {
+  text-decoration-color: #0d47a1;
+}
+
+/* Section titles carry the dividers. Spacing separates individual entries. */
+.pub-list {
+  border-top: 0;
+}
+
+.pub-list > li {
+  border-bottom: 0;
+}
+
+.pub-group + .pub-group {
+  margin-top: 1.65rem;
+}
+
+.pub-group h3 {
+  margin: 0 0 0.45rem;
+  color: #383b40;
+  font: 600 0.93rem/1.5 system-ui, sans-serif;
+}
+
+.pub-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.pub-meta-text {
+  min-width: 0;
+}
+
+.pub-meta .paper-award {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 8.7rem;
+  min-height: 3rem;
+  padding: 0.32rem 1.08rem 0.42rem;
+  border: 0;
+  background: url("laurel-wreath.png") center / 100% 100% no-repeat;
+  color: #694c28;
+  font: 600 0.62rem/1.13 Georgia, serif;
+  letter-spacing: 0;
+  white-space: normal;
+}
+
+.paper-award-name {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+
+.paper-award-name > span {
+  white-space: nowrap;
+}
+
+@media (max-width: 420px) {
+  .pub-meta {
+    gap: 0.45rem;
+  }
+
+  .pub-meta .paper-award {
+    flex-basis: 7.65rem;
+    font-size: 0.56rem;
+  }
+}
+
+/* --- Awards section -------------------------------- */
+.award-list {
+  list-style: none;
+  max-width: 44rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.award-list > li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  column-gap: 0.75rem;
+  padding: 0.63rem 0;
+  border: 0;
+}
+
+.award-list > li::before {
+  content: none;
+}
+
+.award-list .award-description {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.award-list strong {
+  color: #282b31;
+  font: 600 1.03rem/1.4 Georgia, serif;
+}
+
+.award-list .award-detail,
+.award-list time {
+  color: #606875;
+  font: 400 0.79rem/1.5 system-ui, sans-serif;
+}
+
+.award-list time {
+  font-variant-numeric: tabular-nums;
+}
+
+/* --- Footer ---------------------------------------- */
+.site-footer {
+  border-top: 0;
+  padding: 1rem 2.75rem;
+  background: #fff;
+  margin-top: auto;
+}
+
+.footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  font-family: system-ui, sans-serif;
+  font-size: 0.75rem;
+  color: #5f5f5c;
+  font-weight: 400;
+}
+
+/* --- Focus states ---------------------------------- */
+:focus-visible {
+  outline: 2px solid #0d47a1;
+  outline-offset: 2px;
+}
+
+/* --- Skip link ------------------------------------- */
+.skip-link:not(:focus) {
+  clip-path: inset(50%);
+}
+
+/* ===== RESPONSIVE: 1200px and down =============== */
+@media (max-width: 1200px) {
+  .masthead-inner {
+    padding: 2rem 2rem;
+  }
+
+  #content {
+    padding: 2rem 2rem 3rem;
+  }
+
+  .footer-inner {
+    padding: 0 1rem;
+  }
+
+  .masthead::before {
+    right: 1.5rem;
+    width: 180px;
+    height: 160px;
+  }
+}
+
+/* ===== RESPONSIVE: tablet (700px and down) ===== */
+@media (max-width: 700px) {
+  .masthead {
+    overflow: visible;
+  }
+
+  .masthead-inner {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .identity {
+    grid-template-columns: minmax(0, 1fr) 110px;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .avatar {
+    max-width: 130px;
+  }
+
+  h1.name {
+    font-size: 2rem;
+    letter-spacing: -0.015em;
+  }
+
+  .name-zh {
+    font-size: 0.7rem;
+    margin-top: 0.3rem;
+  }
+
+  .role {
+    font-size: 0.75rem;
+    margin-top: 0.5rem;
+  }
+
+  .affil {
+    font-size: 0.72rem;
+  }
+
+  .contact {
+    margin-top: 0.5rem;
+    gap: 0.25rem;
+  }
+
+  .contact li {
+    font-size: 0.72rem;
+  }
+
+  .site-nav {
+    gap: 1rem;
+    padding-top: 0.75rem;
+  }
+
+  .site-nav a {
+    font-size: 0.75rem;
+  }
+
+  #content {
+    padding: 1.5rem 1.25rem 2.5rem;
+  }
+
+  .section-title {
+    font-size: 1.35rem;
+    padding: 0.65rem 0 0;
+    margin-bottom: 0.65rem;
+  }
+
+  #bio .bio-text {
+    font-size: 0.9rem;
+    line-height: 1.7;
+  }
+
+  .footer-inner {
+    font-size: 0.72rem;
+  }
+
+  .masthead::before {
+    display: none;
+  }
+}
+
+/* ===== RESPONSIVE: mobile (390px and down) ===== */
+@media (max-width: 390px) {
+  .masthead-inner {
+    padding: 1.5rem 1rem;
+  }
+
+  .identity {
+    grid-template-columns: minmax(0, 1fr) 90px;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .avatar {
+    max-width: 100px;
+  }
+
+  h1.name {
+    font-size: clamp(1.65rem, 7.6vw, 1.95rem);
+    line-height: 1.1;
+  }
+
+  .name-zh {
+    font-size: 0.65rem;
+    margin-top: 0.25rem;
+  }
+
+  .role {
+    font-size: 0.7rem;
+    margin-top: 0.4rem;
+  }
+
+  .affil {
+    font-size: 0.68rem;
+    line-height: 1.5;
+  }
+
+  .contact {
+    margin-top: 0.4rem;
+    gap: 0.2rem;
+  }
+
+  .contact li {
+    font-size: 0.68rem;
+  }
+
+  .site-nav {
+    gap: 0.75rem;
+    padding-top: 0.6rem;
+  }
+
+  .site-nav a {
+    font-size: 0.7rem;
+  }
+
+  #content {
+    padding: 1.25rem 1rem 2rem;
+  }
+
+  .section-title {
+    font-size: 1.3rem;
+    padding: 0.6rem 0 0;
+    margin-bottom: 0.6rem;
+  }
+
+  #bio .bio-text {
+    font-size: 0.875rem;
+    line-height: 1.65;
+  }
+
+  .footer-inner {
+    font-size: 0.68rem;
+    padding: 0;
+  }
+
+  .site-footer {
+    padding: 0.9rem 1rem;
+  }
+}

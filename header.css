@@ -1,0 +1,184 @@
+.masthead {
+  border-bottom: 0;
+}
+
+.masthead::before {
+  content: none;
+}
+
+.masthead .masthead-inner {
+  padding-block: 1.8rem 0;
+}
+
+.masthead #profile.portrait-layout {
+  --header-ink: #172a45;
+  --header-link: #284671;
+  --header-rule: #c8d4e3;
+  display: grid;
+  grid-template-columns: minmax(11.5rem, 14rem) minmax(0, 1fr);
+  grid-template-areas:
+    "photo identity"
+    "photo contact";
+  align-content: center;
+  align-items: start;
+  column-gap: 2.55rem;
+  row-gap: 0.85rem;
+  margin: 0;
+  padding: 1.55rem 2rem;
+  background: #fff;
+}
+
+.masthead .portrait-layout .avatar {
+  grid-area: photo;
+  align-self: center;
+  justify-self: start;
+  position: relative;
+  isolation: isolate;
+  width: 10.25rem;
+  max-width: 100%;
+  margin: 0 0 0 1.1rem;
+}
+
+.masthead .portrait-layout .avatar img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 0;
+  box-shadow: 0 0 0 1px rgb(23 42 69 / 10%);
+}
+
+.masthead .portrait-layout .identity-text {
+  grid-area: identity;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+}
+
+.masthead .portrait-layout .name {
+  font-size: clamp(2.15rem, 4.2vw, 3.55rem);
+  line-height: 1.06;
+  letter-spacing: -0.04em;
+  color: var(--header-ink);
+}
+
+.masthead .portrait-layout .name-zh {
+  margin: 0.45rem 0 0;
+  color: #405675;
+  letter-spacing: 0.1em;
+  font-size: 0.88rem;
+}
+
+.masthead .portrait-layout .role {
+  margin: 0.85rem 0 0;
+  font-size: 0.91rem;
+  font-weight: 650;
+  color: var(--header-ink);
+}
+
+.masthead .portrait-layout .affil {
+  margin: 0.17rem 0 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #42546b;
+}
+
+.masthead .portrait-layout .contact {
+  grid-area: contact;
+  flex-flow: row wrap;
+  gap: 0.35rem 1rem;
+  margin: 0;
+}
+
+.masthead .portrait-layout .contact li {
+  color: #42546b;
+  font-size: 0.79rem;
+}
+
+.masthead .portrait-layout .contact a {
+  color: var(--header-link);
+  border: 0;
+  text-decoration: underline;
+  text-decoration-color: var(--header-rule);
+  text-underline-offset: 0.18em;
+}
+
+.masthead .portrait-layout .contact a:hover {
+  text-decoration-color: var(--header-link);
+  padding-bottom: 0;
+}
+
+@media (max-width: 850px) {
+  .masthead #profile.portrait-layout {
+    grid-template-columns: minmax(9rem, 11rem) minmax(0, 1fr);
+    column-gap: 1.65rem;
+  }
+
+  .masthead .portrait-layout .avatar {
+    width: 8.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .masthead .masthead-inner {
+    padding-block: 1rem 0;
+  }
+
+  .masthead #profile.portrait-layout {
+    grid-template-columns: clamp(5.4rem, 25vw, 7rem) minmax(0, 1fr);
+    grid-template-areas:
+      "photo identity"
+      "contact contact";
+    align-items: center;
+    column-gap: 0.9rem;
+    row-gap: 0.8rem;
+    padding: 1rem 0.9rem 0.7rem;
+  }
+
+  .masthead .portrait-layout .avatar {
+    width: 100%;
+    margin: 0 0 0 0.25rem;
+  }
+
+  .masthead .portrait-layout .name {
+    font-size: clamp(1.55rem, 6.5vw, 2.05rem);
+    line-height: 1.05;
+  }
+
+  .masthead .portrait-layout .name-zh {
+    margin-top: 0.3rem;
+    font-size: 0.73rem;
+  }
+
+  .masthead .portrait-layout .role {
+    font-size: 0.77rem;
+    margin-top: 0.55rem;
+  }
+
+  .masthead .portrait-layout .affil {
+    font-size: 0.73rem;
+  }
+
+  .masthead .portrait-layout .contact {
+    gap: 0.3rem 0.9rem;
+  }
+
+  .masthead .portrait-layout .contact li {
+    font-size: 0.74rem;
+  }
+}
+
+/* A fine divider on the same axis as the body. */
+.masthead #profile.portrait-layout::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 1px;
+  background: #dedede;
+  pointer-events: none;
+}
+
+.masthead #profile.portrait-layout {
+  --header-ink: #24272d;
+  --header-link: #35445a;
+}

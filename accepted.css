@@ -1,0 +1,22 @@
+.pub-entry .pub-status {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.pub-entry .pub-status {
+  color: #4c5964;
+  font-weight: 550;
+}
+
+.pub-entry .pub-status::before {
+  content: "·";
+  display: inline-block;
+  margin-inline: 0.44rem;
+  color: #8995a1;
+}
